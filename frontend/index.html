@@ -16,11 +16,31 @@
 
     <main class="max-w-7xl mx-auto px-4 py-8 space-y-12">
 
-        <!-- 1. QUÉ RESOLVEMOS (3 PILARES) - AHORA AL COMIENZO -->
+        <!-- 1. HERO INSTITUCIONAL (SIN BOTONES ADENTRO) -->
+        <section class="bg-brand-card rounded-card p-8 md:p-12 border border-brand-tagBg grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-5">
+                <span class="inline-block px-4 py-1.5 rounded-pill bg-brand-tagBg text-brand-primary text-xs font-bold tracking-widest uppercase">
+                    Licencias SaaS Institucional &bull; Provincia de Buenos Aires
+                </span>
+                <h1 class="text-3xl md:text-5xl font-serif font-bold text-brand-textDark leading-tight">
+                    Plataforma digital para gestionar perros y gatos perdidos, adopciones y zoonosis.
+                </h1>
+                <p class="text-brand-textMuted text-base md:text-lg leading-relaxed">
+                    Conectamos municipalidades, refugios y vecinos en un solo lugar: descomprimimos refugios saturados, centralizamos búsquedas por zona y difundimos campañas oficiales de vacunación y castración.
+                </p>
+            </div>
+            <div class="lg:col-span-5">
+                <div class="rounded-card overflow-hidden border border-brand-tagBg aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=800&q=80" alt="Perro y gato juntos" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. QUÉ RESOLVEMOS (3 PILARES) + FILA DE 3 BOTONES DEBAJO -->
         <section class="space-y-6">
             <div class="max-w-2xl">
                 <span class="text-xs font-bold tracking-widest text-brand-accent uppercase">Impacto Municipal Directo</span>
-                <h1 class="text-2xl md:text-4xl font-serif font-bold text-brand-textDark mt-1">¿Qué hacemos y qué problemática resolvemos?</h1>
+                <h2 class="text-2xl md:text-4xl font-serif font-bold text-brand-textDark mt-1">¿Qué hacemos y qué problemática resolvemos?</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -60,36 +80,17 @@
                     </a>
                 </div>
             </div>
-        </section>
 
-        <!-- 2. HERO INSTITUCIONAL CON ACCESOS DIRECTOS -->
-        <section class="bg-brand-card rounded-card p-8 md:p-12 border border-brand-tagBg grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-7 space-y-5">
-                <span class="inline-block px-4 py-1.5 rounded-pill bg-brand-tagBg text-brand-primary text-xs font-bold tracking-widest uppercase">
-                    Licencias SaaS Institucional &bull; Provincia de Buenos Aires
-                </span>
-                <h2 class="text-3xl md:text-5xl font-serif font-bold text-brand-textDark leading-tight">
-                    Plataforma digital para gestionar perros y gatos perdidos, adopciones y zoonosis.
-                </h2>
-                <p class="text-brand-textMuted text-base md:text-lg leading-relaxed">
-                    Conectamos municipalidades, refugios y vecinos en un solo lugar: descomprimimos refugios saturados, centralizamos búsquedas por zona y difundimos campañas oficiales de vacunación y castración.
-                </p>
-                <div class="flex flex-wrap gap-3 pt-2">
-                    <a href="catalogo.html" class="bg-brand-accent hover:bg-brand-accentHover text-white px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors inline-flex items-center gap-2">
-                        Explorar Catálogo y Perdidos &rarr;
-                    </a>
-                    <a href="campanas.html" class="bg-brand-primary hover:bg-brand-textDark text-white px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors inline-flex items-center gap-2">
-                        Ver Campañas de Zoonosis
-                    </a>
-                    <a href="login.html" class="border border-brand-primary text-brand-primary hover:bg-brand-tagBg/50 px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors">
-                        Registrar Refugio / Municipio
-                    </a>
-                </div>
-            </div>
-            <div class="lg:col-span-5">
-                <div class="rounded-card overflow-hidden border border-brand-tagBg aspect-[4/3]">
-                    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=800&q=80" alt="Perro y gato juntos" class="w-full h-full object-cover">
-                </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+                <a href="catalogo.html" class="text-center bg-brand-accent hover:bg-brand-accentHover text-white px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors">
+                    Explorar Catálogo y Perdidos &rarr;
+                </a>
+                <a href="campanas.html" class="text-center bg-brand-primary hover:bg-brand-textDark text-white px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors">
+                    Ver Campañas de Zoonosis
+                </a>
+                <a href="login.html" class="text-center border border-brand-primary text-brand-primary hover:bg-brand-tagBg/50 px-7 py-3.5 rounded-pill font-semibold text-sm transition-colors">
+                    Registrar Usuario / Refugio
+                </a>
             </div>
         </section>
 
