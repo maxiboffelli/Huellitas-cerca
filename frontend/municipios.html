@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Municipios Adheridos - Código Pescar</title>
+    <title>Municipios Adheridos - Huellitas Cerca</title>
     <link rel="icon" type="image/png" href="assets/pata.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -15,25 +15,15 @@
     <header id="app-header" class="bg-brand-bg border-b border-brand-tagBg sticky top-0 z-50"></header>
 
     <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
-        <div class="bg-brand-card rounded-card p-8 border border-brand-tagBg">
-            <span class="text-xs font-bold tracking-widest text-brand-accent uppercase">Licencias SaaS B2G</span>
-            <h1 class="text-3xl font-serif font-bold text-brand-textDark mt-1">Municipalidades de Buenos Aires Adheridas</h1>
-            <p class="text-sm text-brand-textMuted mt-2 max-w-3xl">
-                Gobiernos locales que utilizan nuestra plataforma para centralizar el control de zoonosis, transparencia en adopciones y gestión de animales en la vía pública.
-            </p>
-        </div>
-
-        <div id="grid-municipios" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
-
-        <!-- CTA: SUMATE A NUESTRA RED -->
+        <!-- 1. PRIMERO: CTA SUMATE A NUESTRA RED -->
         <div class="bg-brand-card rounded-card p-8 md:p-10 border border-brand-greenBadge grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             <div class="md:col-span-8 space-y-4">
                 <span class="inline-block px-4 py-1.5 rounded-pill bg-brand-greenBadge text-white text-xs font-bold tracking-widest uppercase">
                     <i class="fa-solid fa-handshake mr-1.5"></i> Para Municipalidades
                 </span>
-                <h2 class="text-2xl md:text-3xl font-serif font-bold text-brand-textDark">
+                <h1 class="text-2xl md:text-4xl font-serif font-bold text-brand-textDark">
                     Sumate a nuestra red de municipios
-                </h2>
+                </h1>
                 <p class="text-sm text-brand-textMuted leading-relaxed">
                     Implementá <strong class="text-brand-textDark">Huellitas Cerca</strong> en tu partido y gestioná adopciones, animales perdidos y campañas de zoonosis de forma digital, centralizada y transparente.
                 </p>
@@ -41,14 +31,14 @@
                     <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-greenBadge mt-0.5 shrink-0"></i> Panel exclusivo de Administración para el área de Zoonosis</li>
                     <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-greenBadge mt-0.5 shrink-0"></i> Red de refugios vinculados al municipio con sello oficial</li>
                     <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-greenBadge mt-0.5 shrink-0"></i> Campañas de vacunación/castración con recordatorios por WhatsApp</li>
-                    <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-greenBadge mt-0.5 shrink-0"></i> Métricas de impacto: adopciones logradas, castaciones y más</li>
+                    <li class="flex items-start gap-2"><i class="fa-solid fa-check text-brand-greenBadge mt-0.5 shrink-0"></i> Métricas de impacto: adopciones logradas, castraciones y más</li>
                     <li class="flex items-start gap-2"><i class="fa-solid fa-star text-brand-accent mt-0.5 shrink-0"></i> <strong>1 mes de prueba gratis</strong> para municipios que se sumen ahora</li>
                 </ul>
             </div>
             <div class="md:col-span-4 flex flex-col gap-3">
                 <!-- Formulario de interés / CTA de activación -->
                 <div class="bg-brand-bg rounded-card p-5 border border-brand-tagBg space-y-3">
-                    <h3 class="font-serif font-bold text-lg text-brand-textDark">¡Quiero activar mi municipio!</h3>
+                    <h2 class="font-serif font-bold text-lg text-brand-textDark">¡Quiero activar mi municipio!</h2>
                     <p class="text-xs text-brand-textMuted">Completá tus datos y te contactamos para activar la prueba gratuita.</p>
                     <form id="form-interes-municipio" class="space-y-2.5 text-sm" onsubmit="enviarInteres(event)">
                         <input type="text" id="interes-municipio" required placeholder="Nombre del Municipio / Partido"
@@ -69,6 +59,18 @@
                 </div>
             </div>
         </div>
+
+        <!-- 2. SEGUNDO: ENCABEZADO MUNICIPALIDADES ADHERIDAS -->
+        <div class="bg-brand-card rounded-card p-8 border border-brand-tagBg">
+            <span class="text-xs font-bold tracking-widest text-brand-accent uppercase">Licencias SaaS B2G</span>
+            <h2 class="text-3xl font-serif font-bold text-brand-textDark mt-1">Municipalidades de Buenos Aires Adheridas</h2>
+            <p class="text-sm text-brand-textMuted mt-2 max-w-3xl">
+                Gobiernos locales que utilizan nuestra plataforma para centralizar el control de zoonosis, transparencia en adopciones y gestión de animales en la vía pública.
+            </p>
+        </div>
+
+        <!-- 3. TERCERO: MUNICIPIOS ACTIVOS -->
+        <div id="grid-municipios" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
     </main>
 
     <script src="js/api.js"></script>
